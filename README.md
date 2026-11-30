@@ -4,12 +4,11 @@ Academic website for Abdel-Hamid Bello, built as a lightweight static site for G
 
 ## Pages
 
-- `index.html` — homepage
-- `research.html` — publications, working papers, and work in progress
-- `teaching.html` — teaching experience
-- `contact.html` — contact and academic profile
-- `assets/style.css` — site design
-- `assets/main.js` — mobile navigation and footer year
+- `index.html` — home: about, job market paper, publications in brief, references
+- `research.html` — publications, working papers, work in progress, policy writing
+- `teaching.html` — teaching experience and statements
+- `contact.html` — redirects to the references on the home page
+- `assets/site.css` — site design
 
 ## GitHub Pages
 

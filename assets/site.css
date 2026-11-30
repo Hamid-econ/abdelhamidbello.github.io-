@@ -96,3 +96,8 @@ footer{border-top:1px solid var(--rule);color:var(--faint);font-size:13px;text-a
   .jmp{padding:18px}
   .teach td.when{width:110px}
 }
+.nav a.active{color:var(--accent)}
+.pubshort{margin:0;padding-left:1.1em}
+.pubshort li{margin:0 0 8px}
+.pubshort .t{font-weight:600}
+.more{margin-top:12px;font-size:15px}
