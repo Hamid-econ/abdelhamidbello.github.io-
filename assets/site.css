@@ -106,3 +106,6 @@ footer{border-top:1px solid var(--rule);color:var(--faint);font-size:13px;text-a
 .news li{padding:8px 0;border-bottom:1px solid #eee;font-size:15.5px}
 .news li:last-child{border-bottom:0}
 .ndate{display:inline-block;min-width:118px;font-size:13px;font-weight:600;color:#666;text-transform:uppercase;letter-spacing:.03em}
+.wipfig{margin:10px 0 6px;max-width:560px}
+.wipfig img{width:100%;height:auto;border:1px solid #eee;display:block}
+.wipfig figcaption{font-size:13px;color:#666;margin-top:5px;line-height:1.45}
